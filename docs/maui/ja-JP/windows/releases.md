@@ -12,8 +12,11 @@
 - [設定画面画面のデザインを変更して、項目を追加しました。併せて読書の手帳について画面もデザインを変更しました。](https://github.com/yamasuto/ReadingNotes.Maui/issues/50)
 - フィルターと並び替えのシートで、ボタンの位置を上部に移動しました。
 - フィルターと並び替えのシートは、最大で表示するように変更しました。
-- [[Android] 説明、感想の入力ページで適用ボタンの位置を変更しました（隠れることがあるのを回避）。](https://github.com/yamasuto/ReadingNotes.Maui/issues/41)
+- ~~[[Android] 説明、感想の入力ページで適用ボタンの位置を変更しました（隠れることがあるのを回避）。](https://github.com/yamasuto/ReadingNotes.Maui/issues/41)~~
+    - 再考中 <https://github.com/yamasuto/ReadingNotes.Maui/issues/65>
 - バックアップと復元画面に登録済みの記録の数を表示するように変更しました。
+- [ビブリオ以外の対応できたファイルをインポートする機能を追加しました。](https://github.com/yamasuto/ReadingNotes.Maui/discussions/58)
+- [記録の状態を色で表示するようにしました。](https://github.com/yamasuto/ReadingNotes.Maui/discussions/64)
 
 ## 1.2.0
 
