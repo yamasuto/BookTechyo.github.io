@@ -1,8 +1,10 @@
 # ![icon](./note.png) **Book Techyo**
 
-This is an application for managing book impressions and notes.
+**Book Techyo** is an app for managing your reading notes and impressions of books.
 
-This app is free and doesn't show ads. Also, there are no in-app purchases.
+The app is completely free, with no ads or in-app purchases.
+
+All your data is stored locally on your device. You can use the app offline, except when retrieving book information.
 
 [Other similar applications](./other_apps.md)
 
