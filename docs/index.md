@@ -2,19 +2,23 @@
 
 This is an application for managing book impressions and notes.
 
+This app is free and doesn't show ads. Also, there are no in-app purchases.
+
+[Other similar applications](./other_apps.md)
+
 ## .NET MAUI
 
 .NET MAUI app for Android and Windows Desktop.
 
-### [.NET MAUI app Manuals](./maui/maui.md)
+### .NET MAUI app Manuals
 
-#### ![windows](./maui/common/images/laptop_windows_32dp_434343_FILL0_wght400_GRAD0_opsz40.png)
+#### ![windows](./maui/common/images/laptop_windows_32dp_434343_FILL0_wght400_GRAD0_opsz40.png) Windows
 
 ![English](./maui/common/images/sentiment_satisfied_32dp_000000_FILL0_wght400_GRAD0_opsz40.png) [Windows, English](./maui/en-US/windows/maui.md)
 
 - [Release](./maui/en-US/windows/releases.md)
 
-![japanese](./maui/common/images/japanese_flag_32dp_000000_FILL0_wght400_GRAD0_opsz40.png)[Windows, Japanese](./maui/ja-JP/windows/maui.md)
+![japanese](./maui/common/images/japanese_flag_32dp_000000_FILL0_wght400_GRAD0_opsz40.png)[Windows, 日本語](./maui/ja-JP/windows/maui.md)
 
 - [リリース履歴](./maui/ja-JP/windows/releases.md)
 
@@ -26,13 +30,15 @@ This is an application for managing book impressions and notes.
 
 Store ID: 9N3D6MXN4WGG -->
 
-#### ![android](./maui/common/images/android_32dp_434343_FILL0_wght400_GRAD0_opsz40.png)
+#### ![android](./maui/common/images/android_32dp_434343_FILL0_wght400_GRAD0_opsz40.png) Android
 
-![English](./maui/common/images/sentiment_satisfied_32dp_000000_FILL0_wght400_GRAD0_opsz40.png) [Android, English](./maui/en-US/android/maui.md)
+*The android app has not been released yet.*
+
+![English](./maui/common/images/sentiment_very_dissatisfied_32dp_1F1F1F_FILL0_wght400_GRAD0_opsz40.png) [Android, English](./maui/en-US/android/maui.md)
 
 - [Release](./maui/en-US/android/releases.md)
 
-![japanese](./maui/common/images/japanese_flag_32dp_000000_FILL0_wght400_GRAD0_opsz40.png)[Android, Japanese](./maui/ja-JP/android/maui.md)
+![japanese](./maui/common/images/onsen_32dp_1F1F1F_FILL0_wght400_GRAD0_opsz40.png)[Android, 日本語](./maui/ja-JP/android/maui.md)
 
 - [リリース履歴](./maui/ja-JP/android/releases.md)
 
