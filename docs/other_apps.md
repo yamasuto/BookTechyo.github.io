@@ -1,5 +1,7 @@
 # Other applications
 
+<!--「Other applications」は「他のアプリ（複数）」を指す不特定表現で、「The other applications」は「すでに話題に出た2つ以上のうち、残りの特定されたアプリたち」を指します -->
+
 |Application|Windows|Android|iOS|
 |-|-|-|-|
 |[読書管理ビブリア](https://biblia978.com/)|-|-|available|
